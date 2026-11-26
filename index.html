@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>HALAL WORK WITH ZORO TRADER | Free Telegram Community</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Meta Pixel Base Code (Replace YOUR_PIXEL_ID_HERE with your actual Pixel ID) -->
+  <script>
+    const META_PIXEL_ID = 'YOUR_PIXEL_ID_HERE';
+
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+
+    if (META_PIXEL_ID && META_PIXEL_ID !== 'YOUR_PIXEL_ID_HERE') {
+      fbq('init', META_PIXEL_ID);
+      fbq('track', 'PageView');
+    }
+  </script>
+
+  <style>
+    :root {
+      --bg-deep: #04120b;
+      --bg-radial: #0a291a;
+      --card-bg: rgba(11, 34, 22, 0.85);
+      --card-border: rgba(45, 212, 131, 0.16);
+      --gold: #eab308;
+      --gold-soft: #facc15;
+      --emerald-cta: #2cd47e;
+      --emerald-cta-hover: #22c56e;
+      --emerald-glow: rgba(44, 212, 126, 0.34);
+      --text-main: #ffffff;
+      --text-muted: #9eb5a8;
+      --text-subtle: #6e8779;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      overflow-x: hidden;
+      position: relative;
+      background-image:
+        radial-gradient(circle at 50% 18%, var(--bg-radial) 0%, var(--bg-deep) 68%),
+        radial-gradient(circle at 25px 25px, rgba(255, 255, 255, 0.025) 14px, transparent 15px);
+      background-size: 100% 100%, 54px 54px;
+    }
+
+    /* Top Scrolling Marquee */
+    .top-ticker {
+      width: 100%;
+      background: rgba(6, 22, 14, 0.94);
+      border-bottom: 1px solid rgba(45, 212, 131, 0.12);
+      padding: 9px 0;
+      overflow: hidden;
+      white-space: nowrap;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(8px);
+    }
+
+    .ticker-track {
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+      animation: marquee 22s linear infinite;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: #c5d6cc;
+      text-transform: uppercase;
+    }
+
+    .ticker-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+      display: inline-block;
+      box-shadow: 0 0 8px rgba(234, 179, 8, 0.6);
+    }
+
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Main Container */
+    .container {
+      width: 100%;
+      max-width: 440px;
+      padding: 28px 18px 42px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    /* Profile Avatar + Verified Badge */
+    .avatar-wrapper {
+      position: relative;
+      width: 132px;
+      height: 132px;
+      margin-bottom: 18px;
+    }
+
+    .avatar-ring {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      padding: 3.5px;
+      background: linear-gradient(145deg, #facc15, #b45309, #fde047);
+      box-shadow: 0 0 28px rgba(234, 179, 8, 0.25);
+    }
+
+    .avatar-img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      background: #0a2015;
+    }
+
+    .verified-badge {
+      position: absolute;
+      bottom: 4px;
+      right: 4px;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #22c55e;
+      border: 3px solid #05160e;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+    }
+
+    .verified-badge svg {
+      width: 16px;
+      height: 16px;
+      stroke: #04120b;
+      stroke-width: 3;
+      fill: none;
+    }
+
+    /* Eyebrow & Title */
+    .community-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: #d4b96a;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .community-tag svg {
+      width: 13px;
+      height: 13px;
+      fill: var(--gold);
+    }
+
+    h1.brand-title {
+      font-size: 26px;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+
+    .trust-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #d7e5dd;
+      margin-bottom: 24px;
+    }
+
+    .trust-check {
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      background: #22c55e;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .trust-check svg {
+      width: 12px;
+      height: 12px;
+      stroke: #04120b;
+      stroke-width: 3;
+      fill: none;
+    }
+
+    /* 3 Highlight Stat Cards */
+    .stats-grid {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .stat-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 15px 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+    }
+
+    .stat-value {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--gold-soft);
+      margin-bottom: 5px;
+    }
+
+    .stat-label {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--text-muted);
+      line-height: 1.3;
+    }
+
+    /* Primary Telegram CTA Button */
+    .cta-btn {
+      width: 100%;
+      background: linear-gradient(180deg, #3ee08b 0%, #24c36f 100%);
+      color: #04160d;
+      text-decoration: none;
+      border: none;
+      border-radius: 999px;
+      padding: 17px 24px;
+      font-size: 17px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 11px;
+      cursor: pointer;
+      box-shadow: 0 10px 28px var(--emerald-glow), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 14px 32px rgba(44, 212, 126, 0.45);
+    }
+
+    .cta-btn:active {
+      transform: scale(0.98);
+    }
+
+    .cta-btn.loading {
+      opacity: 0.92;
+      pointer-events: none;
+    }
+
+    .tg-icon-circle {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .tg-icon-circle svg {
+      width: 15px;
+      height: 15px;
+      fill: #24c36f;
+      margin-left: -1px;
+    }
+
+    /* Section Divider Label */
+    .section-label {
+      width: 100%;
+      text-align: left;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: var(--text-subtle);
+      text-transform: uppercase;
+      margin: 26px 0 12px;
+      padding-left: 2px;
+    }
+
+    /* Feature List */
+    .features-list {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      margin-bottom: 22px;
+    }
+
+    .feature-item {
+      width: 100%;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 15px 16px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-align: left;
+    }
+
+    .feature-check {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: rgba(234, 179, 8, 0.14);
+      border: 1px solid rgba(234, 179, 8, 0.4);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .feature-check svg {
+      width: 12px;
+      height: 12px;
+      stroke: var(--gold-soft);
+      stroke-width: 2.6;
+      fill: none;
+    }
+
+    .feature-text {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: #f1f7f3;
+    }
+
+    /* Sub-CTA Note, Guard Hint & Disclaimer */
+    .sub-cta-note {
+      margin-top: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .clock-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #e2e8f0;
+      color: #04120b;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 9px;
+      font-weight: 800;
+    }
+
+    .guard-status {
+      margin-top: 10px;
+      min-height: 18px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--gold-soft);
+    }
+
+    .disclaimer {
+      margin-top: 14px;
+      font-size: 11.5px;
+      color: var(--text-subtle);
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Scrolling Ticker -->
+  <div class="top-ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>HALAL MARKET INSIGHTS</span>
+      <span class="ticker-dot"></span>
+      <span>IMPROVED RESULTS</span>
+      <span class="ticker-dot"></span>
+      <span>MONTHLY REPORTS</span>
+      <span class="ticker-dot"></span>
+      <span>FREE TELEGRAM ACCESS</span>
+      <span class="ticker-dot"></span>
+      <span>HALAL MARKET INSIGHTS</span>
+      <span class="ticker-dot"></span>
+      <span>IMPROVED RESULTS</span>
+      <span class="ticker-dot"></span>
+      <span>MONTHLY REPORTS</span>
+      <span class="ticker-dot"></span>
+      <span>FREE TELEGRAM ACCESS</span>
+      <span class="ticker-dot"></span>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- Profile Image -->
+    <div class="avatar-wrapper">
+      <div class="avatar-ring">
+        <img
+          src="https://i.ibb.co/R4dfxLMj/IMG-20261125-013048-553.jpg"
+          alt="HALAL WORK WITH ZORO TRADER"
+          class="avatar-img"
+          loading="eager"
+        />
+      </div>
+      <span class="verified-badge" title="Verified Community">
+        <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+      </span>
+    </div>
+
+    <!-- Eyebrow -->
+    <div class="community-tag">
+      <svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+      <span>FREE TELEGRAM COMMUNITY</span>
+    </div>
+
+    <!-- Brand Name -->
+    <h1 class="brand-title">HALAL WORK WITH ZORO TRADER</h1>
+
+    <!-- Trust Indicator -->
+    <div class="trust-row">
+      <span class="trust-check">
+        <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+      </span>
+      <span>Trusted by thousands of learners</span>
+    </div>
+
+    <!-- 3 Key Metrics -->
+    <section class="stats-grid" aria-label="Community Highlights">
+      <div class="stat-card">
+        <div class="stat-value">24/7</div>
+        <div class="stat-label">Live updates</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">Free</div>
+        <div class="stat-label">Always to join</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">Open</div>
+        <div class="stat-label">Leave anytime</div>
+      </div>
+    </section>
+
+    <!-- Primary CTA Button -->
+    <a
+      href="https://t.me/+VGQ447AT-k4xY2Q1"
+      class="cta-btn js-tg-join"
+      rel="noopener noreferrer"
+    >
+      <span class="tg-icon-circle">
+        <svg viewBox="0 0 24 24">
+          <path d="M21.9 3.6c-.3-.3-.8-.4-1.3-.2L2.4 10.6c-.6.2-.9.7-.9 1.2 0 .5.4 1 .9 1.1l4.6 1.5 1.8 5.5c.2.5.6.9 1.1.9h.2c.4 0 .8-.2 1.1-.6l2.6-3.1 4.8 3.5c.3.2.6.3.9.3.2 0 .4 0 .6-.1.4-.2.7-.6.8-1.1l2.4-14.9c.1-.5-.1-1-.4-1.3zM9.6 14.3l8.6-7.6-6.9 8.7-.3 3.2-1.4-4.3z"/>
+        </svg>
+      </span>
+      <span class="btn-label">Join on Telegram</span>
+    </a>
+
+    <!-- Features Section -->
+    <div class="section-label">WHAT YOU GET</div>
+    <section class="features-list" aria-label="Community Features">
+      <div class="feature-item">
+        <span class="feature-check">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </span>
+        <span class="feature-text">Market Insights &amp; Discussions</span>
+      </div>
+
+      <div class="feature-item">
+        <span class="feature-check">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </span>
+        <span class="feature-text">Learn with Experts</span>
+      </div>
+
+      <div class="feature-item">
+        <span class="feature-check">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </span>
+        <span class="feature-text">Practical Strategies</span>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Button -->
+    <a
+      href="https://t.me/+VGQ447AT-k4xY2Q1"
+      class="cta-btn js-tg-join"
+      rel="noopener noreferrer"
+    >
+      <span class="tg-icon-circle">
+        <svg viewBox="0 0 24 24">
+          <path d="M21.9 3.6c-.3-.3-.8-.4-1.3-.2L2.4 10.6c-.6.2-.9.7-.9 1.2 0 .5.4 1 .9 1.1l4.6 1.5 1.8 5.5c.2.5.6.9 1.1.9h.2c.4 0 .8-.2 1.1-.6l2.6-3.1 4.8 3.5c.3.2.6.3.9.3.2 0 .4 0 .6-.1.4-.2.7-.6.8-1.1l2.4-14.9c.1-.5-.1-1-.4-1.3zM9.6 14.3l8.6-7.6-6.9 8.7-.3 3.2-1.4-4.3z"/>
+        </svg>
+      </span>
+      <span class="btn-label">Join on Telegram</span>
+    </a>
+
+    <!-- Footer Note, Guard Status & Disclaimer -->
+    <div class="sub-cta-note">
+      <span class="clock-dot">✓</span>
+      <span>Free to join &middot; Leave anytime</span>
+    </div>
+
+    <div id="guardStatus" class="guard-status" aria-live="polite"></div>
+
+    <p class="disclaimer">
+      For educational and informational purposes only.
+    </p>
+
+  </main>
+
+  <!-- Strict Proper-Request Gate + Verified Pixel Tracking + Fast Telegram Deep-Link -->
+  <script>
+    (function () {
+      const TELEGRAM_WEB_URL = 'https://t.me/+VGQ447AT-k4xY2Q1';
+      const TELEGRAM_APP_URI = 'tg://join?invite=VGQ447AT-k4xY2Q1';
+      const PAGE_LOAD_TIME = Date.now();
+      const MIN_DWELL_MS = 1300;
+      const STORAGE_KEY = 'zt_proper_lead_v2';
+
+      const statusEl = document.getElementById('guardStatus');
+      let hasGesture = false;
+      let pointerDownPos = null;
+      let pointerDownAt = 0;
+      let lastClickAt = 0;
+      let isRedirecting = false;
+
+      // 1. Track real human pointer / touch / scroll / keyboard signals
+      window.addEventListener('scroll', () => { hasGesture = true; }, { once: true, passive: true });
+      window.addEventListener('keydown', () => { hasGesture = true; }, { once: true, passive: true });
+      window.addEventListener('mousemove', () => { hasGesture = true; }, { once: true, passive: true });
+
+      window.addEventListener('pointerdown', (e) => {
+        if (!e.isTrusted) return;
+        pointerDownPos = { x: e.clientX || 0, y: e.clientY || 0 };
+        pointerDownAt = Date.now();
+      }, { passive: true });
+
+      window.addEventListener('pointerup', (e) => {
+        if (!e.isTrusted || !pointerDownPos) return;
+        const holdTime = Date.now() - pointerDownAt;
+        const dx = (e.clientX || 0) - pointerDownPos.x;
+        const dy = (e.clientY || 0) - pointerDownPos.y;
+        const dist = Math.hypot(dx, dy);
+
+        // Real human tap/click has natural hold duration or slight finger movement
+        if (holdTime >= 25 || dist >= 2) {
+          hasGesture = true;
+        }
+        pointerDownPos = null;
+      }, { passive: true });
+
+      // 2. Automated / headless browser check
+      function isAutomatedBot() {
+        const ua = navigator.userAgent || '';
+        return Boolean(
+          navigator.webdriver ||
+          window._phantom ||
+          window.__nightmare ||
+          window.callPhantom ||
+          /HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|bot|crawler|spider|preview/i.test(ua)
+        );
+      }
+
+      // 3. Fire deduplicated conversion events only once per verified session
+      function fireProperLeadEvents() {
+        try {
+          if (sessionStorage.getItem(STORAGE_KEY)) return;
+          sessionStorage.setItem(STORAGE_KEY, '1');
+        } catch (err) {}
+
+        const eventId = 'proper_tg_' + Date.now() + '_' + Math.random().toString(36).slice(2, 8);
+
+        if (typeof window.fbq === 'function' && META_PIXEL_ID && META_PIXEL_ID !== 'YOUR_PIXEL_ID_HERE') {
+          window.fbq('track', 'Lead', {
+            content_name: 'HALAL WORK WITH ZORO TRADER',
+            content_category: 'Verified Telegram Request'
+          }, { eventID: eventId });
+
+          window.fbq('track', 'Subscribe', {
+            content_name: 'HALAL WORK WITH ZORO TRADER'
+          }, { eventID: eventId + '_sub' });
+
+          window.fbq('trackCustom', 'ProperTelegramRequest', {
+            channel: 'HALAL WORK WITH ZORO TRADER'
+          });
+        }
+      }
+
+      // 4. Open Telegram app fast with web fallback
+      function goToTelegram() {
+        if (isRedirecting) return;
+        isRedirecting = true;
+
+        const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent || '');
+        if (isMobile) {
+          let appOpened = false;
+          const onHide = () => {
+            if (document.hidden) appOpened = true;
+          };
+          document.addEventListener('visibilitychange', onHide, { once: true });
+
+          window.location.href = TELEGRAM_APP_URI;
+
+          setTimeout(() => {
+            document.removeEventListener('visibilitychange', onHide);
+            if (!appOpened && !document.hidden) {
+              window.location.href = TELEGRAM_WEB_URL;
+            }
+          }, 450);
+        } else {
+          window.location.href = TELEGRAM_WEB_URL;
+        }
+      }
+
+      // 5. Handle CTA clicks with strict proper-request verification
+      document.querySelectorAll('.js-tg-join').forEach((btn) => {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault();
+
+          const now = Date.now();
+          const dwell = now - PAGE_LOAD_TIME;
+
+          // Reject untrusted synthetic clicks, bots, and rapid double-taps
+          if (!e.isTrusted || isAutomatedBot()) return;
+          if (now - lastClickAt < 800) return;
+          lastClickAt = now;
+
+          // Require real gesture + minimum dwell time for a proper request
+          if (!hasGesture || dwell < MIN_DWELL_MS) {
+            if (statusEl) {
+              statusEl.textContent = 'Verifying human request... please scroll or tap once more.';
+            }
+            return;
+          }
+
+          if (statusEl) statusEl.textContent = '';
+          const label = this.querySelector('.btn-label');
+          if (label) label.textContent = 'Opening Telegram...';
+          this.classList.add('loading');
+
+          fireProperLeadEvents();
+          goToTelegram();
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
